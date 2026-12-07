@@ -1,5 +1,6 @@
 # Senate Democratic leader candidates for the December 2026 vote
 Researched: 2026-11-04 · Informs: [docs/prd/action-router.md](../prd/action-router.md)
+Superseded by: [senate-leader-candidates-2026-12-07](senate-leader-candidates-2026-12-07.md)
 
 Snapshot taken the evening of 2026-11-04 (US), the day after the midterms. Question: who could replace Chuck Schumer as Senate Democratic leader in the December 2026 caucus vote, or condition their vote on him, and which of them has a stated position on stripping NDAA §1217 (the Senate's US–Israel defense-integration section) and opposing a new MOU. Output feeds `our_picks` on the Senate leader goal (PRD Open question 1, decided 2026-11-04). Items marked **VERIFY** were not confirmed from a primary source.
 
